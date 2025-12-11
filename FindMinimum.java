@@ -5,7 +5,7 @@ public class FindMinimum {
         Random random = new Random();
             int minimum = 100;
         for (int i = 0; i < 10; i++) {
-            int randomNumber = random.nextInt(100); 
+            int randomNumber = (int) (Math.random() * 100); 
             System.out.println(randomNumber);
             if (randomNumber < minimum) {
                 minimum = randomNumber; 
@@ -14,7 +14,7 @@ public class FindMinimum {
         return minimum;
     }
     public static void main(String[] args) {
-        int smallestNumber = findMin();
-        System.out.println("small number" + smallestNumber);
+        int smallnumber = findMin();
+        System.out.println("small number" + smallnumber);
     }
 }
